@@ -1,0 +1,31 @@
+## Interface: 11402
+## Author: Aznamir, Dyaxler, Es + Raven/Turtle timers (from PallyPowerTW 1.18)
+## Title: PallyPower |cffE07A1FRaven|r
+## Version: v1.4.5-classic-raven
+## Notes: Raid/Party Paladin buffs — Classic Ace3 UI with Turtle/Raven blessing durations (10m/30m)
+## Notes-ruRU: Баффы паладина для группы/рейда — таймеры как на Turtle 1.18
+## DefaultState: enabled
+## OptionalDeps: Ace3, LibSharedMedia-3.0, SharedMedia
+## X-Category: Paladin
+## X-Embeds: Ace3, LibClassicDurations, LibSharedMedia-3.0, LibUIDropDownMenu
+## SavedVariables: PallyPowerDB, PallyPower_Assignments, PallyPower_NormalAssignments, PallyPower_AuraAssignments, PallyPower_SavedPresets, PallyPower_ChanNames, LCD_Data, LCD_GUIDAccess
+
+#@no-lib-strip@
+embeds.xml
+#@end-no-lib-strip@
+
+locale\enUS.lua
+locale\ruRU.lua
+locale\deDE.lua
+locale\frFR.lua
+locale\koKR.lua
+locale\esES.lua
+locale\esMX.lua
+locale\ptBR.lua
+locale\zhCN.lua
+locale\zhTW.lua
+
+PallyPower.lua
+PallyPowerValues.lua
+PallyPowerOptions.lua
+PallyPower_Vanilla.xml
